@@ -62,33 +62,7 @@ Blink Count Display
 
 ---
 
-## 🖼️ Screenshots
 
-### Application Interface
-
-Add screenshot here:
-
-```text
-images/application-interface.png
-```
-
-### Face and Eye Detection
-
-Add screenshot here:
-
-```text
-images/eye-detection.png
-```
-
-### Blink Detection Output
-
-Add screenshot here:
-
-```text
-images/blink-counter.png
-```
-
----
 
 ## 🛠️ Technology Stack
 
